@@ -1,1 +1,53 @@
 # 02 - Arrow Functions
+## Benefits
+1. Much shorter but still readable
+2. Implicit returns (returns without the keyword)
+3. No rebinding of _this_ when used in another function
+
+## Important
+* Always anonymous
+* no stack trace
+* you can assign a anonymous function to a variable to call it. it will not be named though.
+
+## Look
+```javascript
+// Variable
+const names = ['wes', 'kait', 'lux'];
+
+// Normal function
+const fullNames = names.map(function(name) {
+    return `${name} bos`;
+});
+
+// Arrow function
+const fullNames2 = names.map((name) => {
+    return `${name} bos`;
+});
+
+// Option with one parameter
+const fullNames3 = names.map(name => {
+    return `${name} bos`;
+});
+
+// With implicit return
+const fullNames4 = names.map(name => `${name} bos` );
+
+// Without parameters
+const fullNames5 = names.map(() => `cool bos`);
+```
+
+## Usefull Examples
+```javascript
+// Variables
+const race = '100m Dash';
+const winners = ['Hunter Gath', 'Singa Song', 'Imda Bos'];
+const ages = [23,62,45,234,2,62,234,62,34];
+
+// Return of an object
+// race: race is redundant in ES6, just go for race
+// You need additional brackets around the object to embed the object
+const win = winners.map((winner, i) => ({name: winner, race, place: i + 1}));
+
+// Filter for an age
+const old = ages.filter(age => age >= 60);
+```
