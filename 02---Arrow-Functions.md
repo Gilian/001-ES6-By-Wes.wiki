@@ -7,7 +7,8 @@
 ## Important
 * Always anonymous
 * no stack trace
-* you can assign a anonymous function to a variable to call it. it will not be named though.
+* you can assign a anonymous function to a variable to call it. it will not be named though
+* if you use _this_ you will get the parent element of the function you called it on. So if you use _this_ on the top level you will select the window
 
 ## Look
 ```javascript
