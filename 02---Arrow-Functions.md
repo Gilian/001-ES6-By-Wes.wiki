@@ -4,6 +4,10 @@
 2. Implicit returns (returns without the keyword)
 3. No rebinding of _this_ when used in another function
 
+## When not to use them
+1. You need to target _this_ and not the parent
+2. When you need the arguments object (rare)
+
 ## Important
 * Always anonymous
 * no stack trace
@@ -51,4 +55,10 @@ const win = winners.map((winner, i) => ({name: winner, race, place: i + 1}));
 
 // Filter for an age
 const old = ages.filter(age => age >= 60);
+
+// Use a default for your parameters, call undefined if you want to skip a parameter
+function calculateBill(total, tax = 0.13, tip = 0.15) {
+    return total + (total * tax) + (total * tip);
+}
+const totalBill = calculateBill(100, undefined, 0.25);
 ```
