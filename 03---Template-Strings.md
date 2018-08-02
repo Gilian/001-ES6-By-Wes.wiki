@@ -1,7 +1,12 @@
 # Template Strings
 These give you the opportunity to mix in variables into your strings.
+1. Basic Example
+2. Looping over
+3. Conditional
+4. Nested elements
+5. Tagging (run through function)
 
-## Example
+## Basic Example
 ```javascript
 const name = "Tobias";
 console.log(`Hallo ${name}! Willkommen!`);
@@ -71,4 +76,22 @@ const markup = `
       ${renderKeywords(beer.keywords)}
     </div>
 `;
+```
+## Tagging
+You basically call a function onto the template strings. You have to parameters with the strings divided by the template values and the values themself. 
+```javascript
+// ...values converts an unknown number of parameters into an array
+function highlight(strings, ...values) {
+    let str = '';
+    strings.forEach((string, i) => {
+      str += `${string} <span contenteditable class="hl">${values[i] || ''}</span>`;
+    });
+    return str;
+}
+
+const name = 'Snickers';
+const age = 100;
+
+const sentence = highlight`My dog's name is ${name} and he is ${age} years old`;
+document.body.innerHTML = sentence;
 ```
