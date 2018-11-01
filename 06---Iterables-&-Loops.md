@@ -53,3 +53,23 @@ function addUpNumbers() {
 }
 addUpNumbers(10,23,52,34,12,13,123);
 ```
+## Iterate an object
+```javascript
+// Object
+const apple = {
+    color: 'Red',
+    size: 'Medium',
+    weight: 50,
+    sugar: 10
+};
+
+for (const prop in apple) {
+    const value = apple[prop];
+    console.log(value, prop);
+}
+
+// not ready yet? (ES7)
+for (const propp of apple.entries()) {
+    console.log(propp);
+}
+```
