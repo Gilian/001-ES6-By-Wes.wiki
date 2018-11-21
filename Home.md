@@ -8,4 +8,5 @@ This is my follow up on the ES6 tutorial by the great wesbos. Here is the origin
 * [04 - New String Methods](https://github.com/Gilian/001-ES6-By-Wes/wiki/04---New-String-Methods)
 * [05 - Destructuring](https://github.com/Gilian/001-ES6-By-Wes/wiki/05---Destructuring)
 * [06 - Iterables & Looping](https://github.com/Gilian/001-ES6-By-Wes/wiki/06---terables-and-looping)
+* [07 - Arrays](https://github.com/Gilian/001-ES6-By-Wes/wiki/07---arrays)
 * [XX - Usefull Quickies](https://github.com/Gilian/001-ES6-By-Wes/wiki/XX---Usefull-Quickies)
