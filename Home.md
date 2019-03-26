@@ -9,4 +9,5 @@ This is my follow up on the ES6 tutorial by the great wesbos. Here is the origin
 * [05 - Destructuring](https://github.com/Gilian/001-ES6-By-Wes/wiki/05---Destructuring)
 * [06 - Iterables & Looping](https://github.com/Gilian/001-ES6-By-Wes/wiki/06---terables-and-looping)
 * [07 - Arrays](https://github.com/Gilian/001-ES6-By-Wes/wiki/07---arrays)
+* [08 - Spread](https://github.com/Gilian/001-ES6-By-Wes/wiki/08-Spread)
 * [XX - Usefull Quickies](https://github.com/Gilian/001-ES6-By-Wes/wiki/XX---Usefull-Quickies)
